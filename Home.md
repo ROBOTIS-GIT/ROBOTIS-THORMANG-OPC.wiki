@@ -1,4 +1,4 @@
-<img src="https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/ROBOTIS-THORMANG3/THORMANG3_Main.png?raw=true" align="right" width="30%" /> 
+<img src="https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/ROBOTIS-THORMANG3/THORMANG3_Main.png?raw=true" align="right" width="40%" /> 
 
 THORMANG3 Operating PC를 위한 repository  
 자세한 내용은 아래의 링크에 있음  
